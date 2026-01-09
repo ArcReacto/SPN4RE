@@ -1,0 +1,15 @@
+
+NYT Partial Match
+python -m main --bert_directory '/home/hongweijie/桌面/论文实验/Joint Prediction Networks/SPN4RE/pretrained/bert-base-cased' --num_generated_triples 15 --na_rel_coef 1 --max_grad_norm 1 --max_epoch 100 --max_span_length 10 --visible_gpu 0
+NYT Exact Match
+python -m main --bert_directory '/home/hongweijie/桌面/论文实验/Joint Prediction Networks/SPN4RE/pretrained/bert-base-cased' --num_generated_triples 15 --max_grad_norm 2.5 --na_rel_coef 0.25 --max_epoch 100 --max_span_length 10 --visible_gpu 0
+or
+python -m main --bert_directory '/home/hongweijie/桌面/论文实验/Joint Prediction Networks/SPN4RE/pretrained/bert-base-cased' --num_generated_triples 15 --max_grad_norm 1 --na_rel_coef 0.5 --max_epoch 100 --max_span_length 10 --visible_gpu 0
+
+WebNLG Partial Match
+python -m main --bert_directory '/home/hongweijie/桌面/论文实验/Joint Prediction Networks/SPN4RE/pretrained/bert-base-cased' --batch_size 4 --num_generated_triples 10 --na_rel_coef 0.25 --max_grad_norm 20  --max_epoch 100 --encoder_lr 0.00002 --decoder_lr 0.00005 --num_decoder_layers 4 --max_span_length 10 --weight_decay 0.000001 --lr_decay 0.02 --visible_gpu 0
+
+
+bert模型下载地址：https://huggingface.co/google-bert/bert-base-cased/tree/main
+下载文件：config.json;pytorch_model.bin;tokenizer_config.json;vocab.txt
+存放路径：/SPN4RE/pretrained/bert-base-cased
